@@ -1,0 +1,5 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+13:14:43	1374/1374	---MCZ	404	error ('Not%20Found')	text/html	etag:1753468469-ssl-df	https://twaprofitbot.netlify.app/robots.txt		(from )
+13:14:43	1772/1772	---M-Z	200	added ('OK')	text/html	etag:%226a0dca81b46230ae0fd77cac92abbdb5-ssl-df%22	https://twaprofitbot.netlify.app/	C:/My%20Web%20Sites/Live%20Signal/twaprofitbot.netlify.app/index.html	(from )
+13:14:44	182069/182069	---MCZ	200	added ('OK')	application/javascript	etag:%224c526130b169780ca1346ccd75f07a40-ssl-df%22	https://twaprofitbot.netlify.app/assets/index-lY6IPLm5.js	C:/My%20Web%20Sites/Live%20Signal/twaprofitbot.netlify.app/assets/index-lY6IPLm5.js	(from https://twaprofitbot.netlify.app/)
+13:14:44	27581/27581	---MCZ	200	added ('OK')	text/css	etag:%228a426b8b0b09ac387ed49e33680e4273-ssl-df%22	https://twaprofitbot.netlify.app/assets/index-CVEBcGVy.css	C:/My%20Web%20Sites/Live%20Signal/twaprofitbot.netlify.app/assets/index-CVEBcGVy.css	(from https://twaprofitbot.netlify.app/)
